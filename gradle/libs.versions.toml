@@ -24,7 +24,7 @@ ktor = "3.6.2"
 flexmark = "0.64.8"
 selenium = "4.54.0"
 jsoup = "1.24.1"
-webdrivermanager = "6.4.0"
+webdrivermanager = "6.4.1"
 
 [libraries]
 jda = { module = "net.dv8tion:JDA", version.ref = "jda" }
